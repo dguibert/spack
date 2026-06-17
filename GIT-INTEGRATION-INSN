@@ -25,3 +25,5 @@ merge dg/bootstrap-readonly
 . merge dg/ssjon-dump-sorted
 
 merge dg/lmod-hierarchy-multiple-compilers
+
+merge dg/fix-52561-concretizer-target-weight
